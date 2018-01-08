@@ -1,0 +1,1 @@
+The "**GPV Interactive Report/Grid to MSExcel**" APEX plugin and IR_TO_MSEXCEL, IR_TO_XLSX packages are currently available for use in all personal or commercial projects under both the **MIT** and **GPL** licenses. This means that you can choose the license that best suits your project and use it accordingly. Both licenses have been included in this software.
